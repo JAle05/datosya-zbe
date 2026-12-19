@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.JAle05/datosya-zbe",
+  "title": "DatosYa ZBE",
+  "description": "Spain low-emission zones (ZBE): city status, DGT label rules, access and route checks",
+  "version": "1.0.0",
+  "websiteUrl": "https://dn2xnprmu77be.cloudfront.net",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dn2xnprmu77be.cloudfront.net/mcp"
+    }
+  ]
+}
