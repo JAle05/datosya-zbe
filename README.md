@@ -7,6 +7,7 @@
 - **Servidor MCP:** `https://dn2xnprmu77be.cloudfront.net/mcp` (Streamable HTTP)
 - **Web gratuita:** https://dn2xnprmu77be.cloudfront.net/zbe
 - **Registro oficial de MCP:** `io.github.JAle05/datosya-zbe`
+- **Más datos de DatosYa:** [impuestos de herencias, donaciones y vivienda](https://github.com/JAle05/datosya-impuestos)
 
 Este repositorio contiene la documentación y la ficha del servidor ([server.json](server.json)), no su código fuente.
 
