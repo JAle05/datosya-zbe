@@ -5,7 +5,7 @@
 *MCP server for Spain's low-emission zones: city status, DGT label rules, access and route checks. [English below](#english).*
 
 - **Servidor MCP:** `https://dn2xnprmu77be.cloudfront.net/mcp` (Streamable HTTP)
-- **Web gratuita:** https://dn2xnprmu77be.cloudfront.net
+- **Web gratuita:** https://dn2xnprmu77be.cloudfront.net/zbe
 - **Registro oficial de MCP:** `io.github.JAle05/datosya-zbe`
 
 Este repositorio contiene la documentación y la ficha del servidor ([server.json](server.json)), no su código fuente.
