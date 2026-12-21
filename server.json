@@ -3,12 +3,12 @@
   "name": "io.github.JAle05/datosya-zbe",
   "title": "DatosYa ZBE",
   "description": "Spain low-emission zones (ZBE): city status, DGT label rules, access and route checks",
-  "version": "1.0.0",
-  "websiteUrl": "https://dn2xnprmu77be.cloudfront.net",
+  "version": "1.0.1",
+  "websiteUrl": "https://datosya.criter-ia.es/zbe",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://dn2xnprmu77be.cloudfront.net/mcp"
+      "url": "https://datosya.criter-ia.es/zbe/mcp"
     }
   ]
 }

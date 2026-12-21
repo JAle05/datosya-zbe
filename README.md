@@ -4,8 +4,8 @@
 
 *MCP server for Spain's low-emission zones: city status, DGT label rules, access and route checks. [English below](#english).*
 
-- **Servidor MCP:** `https://dn2xnprmu77be.cloudfront.net/mcp` (Streamable HTTP)
-- **Web gratuita:** https://dn2xnprmu77be.cloudfront.net/zbe
+- **Servidor MCP:** `https://datosya.criter-ia.es/zbe/mcp` (Streamable HTTP)
+- **Web gratuita:** https://datosya.criter-ia.es/zbe
 - **Registro oficial de MCP:** `io.github.JAle05/datosya-zbe`
 - **Más datos de DatosYa:** [impuestos de herencias, donaciones y vivienda](https://github.com/JAle05/datosya-impuestos)
 
@@ -18,13 +18,13 @@ En un asistente que admita conectores MCP remotos, añade uno personalizado:
 | Campo | Valor |
 |---|---|
 | Nombre | DatosYa ZBE |
-| URL | `https://dn2xnprmu77be.cloudfront.net/mcp` |
+| URL | `https://datosya.criter-ia.es/zbe/mcp` |
 | Inicio de sesión | Ninguno |
 
 En Claude Code:
 
 ```bash
-claude mcp add --transport http datosya-zbe https://dn2xnprmu77be.cloudfront.net/mcp
+claude mcp add --transport http datosya-zbe https://datosya.criter-ia.es/zbe/mcp
 ```
 
 Después pregunta, por ejemplo: *«¿Cómo está la ZBE de Bilbao?»* o *«¿Qué etiqueta tiene un diésel de 2012?»*
@@ -63,7 +63,7 @@ Hace falta un cliente compatible con x402 y una cartera con USDC en Base. Las he
 
 ## English
 
-Remote MCP server with data on Spain's low-emission zones (ZBE). Add `https://dn2xnprmu77be.cloudfront.net/mcp` as a custom connector; no sign-up.
+Remote MCP server with data on Spain's low-emission zones (ZBE). Add `https://datosya.criter-ia.es/zbe/mcp` as a custom connector; no sign-up.
 
 - **Free:** `buscar_municipio` (find a city), `info_zbe` (status and rules), `estimar_etiqueta` (estimate the DGT label).
 - **Paid per call with x402 (USDC on Base):** `comprobar_acceso` (access check, $0.01), `comprobar_ruta` (route check, $0.03), `cambios_zbe` (changes, $0.01).
